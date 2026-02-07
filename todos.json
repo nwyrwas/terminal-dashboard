@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Try out the dashboard",
+    "done": false
+  },
+  {
+    "task": "Customize config.json",
+    "done": false
+  },
+  {
+    "task": "Start a pomodoro session",
+    "done": false
+  }
+]

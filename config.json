@@ -1,0 +1,14 @@
+{
+  "weather": {
+    "city": "Chicago",
+    "latitude": 41.8781,
+    "longitude": -87.6298
+  },
+  "git": {
+    "repo_path": ""
+  },
+  "rss_feeds": [
+    {"name": "Hacker News", "url": "https://hnrss.org/frontpage?count=5"},
+    {"name": "BBC News", "url": "https://feeds.bbci.co.uk/news/rss.xml"}
+  ]
+}
