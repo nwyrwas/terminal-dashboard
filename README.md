@@ -292,7 +292,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Built with [Textual](https://github.com/Textualize/textual) and [Rich](https://github.com/Textualize/rich)
 - Weather data from [Open-Meteo](https://open-meteo.com/)
 - Inspired by terminal dashboards like `htop`, `gtop`, and `wtfutil`
-
----
-
-Made with Claude Code
