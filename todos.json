@@ -1,14 +1,20 @@
 [
   {
     "task": "Try out the dashboard",
-    "done": false
+    "done": false,
+    "priority": 0,
+    "created_at": null
   },
   {
     "task": "Customize config.json",
-    "done": false
+    "done": false,
+    "priority": 0,
+    "created_at": null
   },
   {
     "task": "Start a pomodoro session",
-    "done": false
+    "done": false,
+    "priority": 0,
+    "created_at": null
   }
 ]

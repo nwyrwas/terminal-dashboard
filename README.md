@@ -32,7 +32,7 @@ A powerful, interactive terminal dashboard built with Python. Monitor your syste
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/terminal-dashboard.git
+   git clone https://github.com/nwyrwas/terminal-dashboard.git
    cd terminal-dashboard
    ```
 
@@ -295,4 +295,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Made with Claude Code
